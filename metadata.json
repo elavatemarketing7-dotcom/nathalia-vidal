@@ -1,0 +1,8 @@
+{
+  "name": "Dra. Nathália Vidal - Harmonização Facial",
+  "description": "Landing page premium focada em conversão para agendamentos via WhatsApp, com quiz interativo e design centrado no expert.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
